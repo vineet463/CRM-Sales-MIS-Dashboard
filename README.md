@@ -53,7 +53,6 @@ Source: [Maven Analytics – CRM Sales Opportunities](https://mavenanalytics.io/
 - Interactive MIS reporting and charts
 
 ## Project File
-[View or download the Excel workbook](CRM-Sales-MIS-Dashboard.xlsx)
-
+[View or download the Excel workbook] [Download here](./CRM-Sales-MIS-Dashboard.xlsx?raw=true)
 ## Conclusion
 This project demonstrates how raw CRM data can be transformed into structured, management-ready reports using Microsoft Excel.
